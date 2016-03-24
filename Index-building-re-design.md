@@ -28,3 +28,7 @@ This is more a set of principles at the moment. To be fleshed out.
 *  Different sources are not equal. There's usually a preferred source for a region of the taxonomic tree. For example, AusFungi may take precedence over APNI for fungi-related matters.
 * Synonyms are then mapped onto the taxon objects
   * It may be the case that sources are in disagreement about whether something is an accepted taxon or a synonym. Resolution based on authority order may be required. This may create the situation where a parent taxon has been removed from the taxonomic tree, which will need some sort of further resolution.
+
+# Comments
+* It would be good to investigate how GBIF handle this issue and try and keep our approach similar, where possible. NdR.
+* I'm wondering how 2 similar but slightly different taxonomies would be represented? Would both exist in their imported structure but then simply have relationship links to the other taxonomies at the species (or lower) level or would the preferred taxonomy be in there and the lesser taxonomy only have the end branches (species & higher) linked to the ends of the preferred taxonomy? In other words could I pull out the lesser taxonomy, including all higher taxa from the system? Or could I only get the version associated with the preferred taxonomy? NdR.
