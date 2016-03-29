@@ -35,5 +35,5 @@ This is more a set of principles at the moment. To be fleshed out.
 * The two indexes currently have different use cases: 
   * Name matching index: Heres a classification, give me the best single match 
   * BIE: Heres a string, search across anything in the ALA (taxa, layers, regions, place names, data set names, collections, wordpress pages) and allow faceting on the results. 
-Thats not to say they couldn't be merged, but the pain required for merging may not be worth it. DM
+The differences are at the built index level and the API. Thats not to say they couldn't be merged, but the effort required for merging may not be worth it. DM
 * The name matching index supports a nested set structure, which the BIE index does not. This allows for searching across the occurrence records via any taxonomic rank. Maintaining/building the nested set is a pain as it means anything that is added to the classification necessitates a full rebuild of the index, and a reprocess in the Biocache.  DM
