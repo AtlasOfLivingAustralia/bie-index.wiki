@@ -32,7 +32,7 @@ This is more a set of principles at the moment. To be fleshed out.
 # Comments
 * It would be good to investigate how GBIF handle this issue and try and keep our approach similar, where possible. NdR.
 * I'm wondering how 2 similar but slightly different taxonomies would be represented? Would both exist in their imported structure but then simply have relationship links to the other taxonomies at the species (or lower) level or would the preferred taxonomy be in there and the lesser taxonomy only have the end branches (species, etc.) linked to the ends of the preferred taxonomy? In other words could I pull out the lesser taxonomy, including all higher taxa from the system? Or could I only get the version associated with the preferred taxonomy? NdR.
-* The two indexes currently have very different use cases: 
+* The two indexes currently have different use cases: 
   * Name matching index: Heres a classification, give me the best single match 
   * BIE: Heres a string, search across anything in the ALA (taxa, layers, regions, place names, data set names, collections, wordpress pages) and allow faceting on the results. 
 Thats not to say they couldn't be merged, but the pain required for merging may not be worth it. DM
