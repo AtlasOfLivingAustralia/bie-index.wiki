@@ -9,7 +9,7 @@ It also means that more detailed information about a taxon, such as standard ver
 It would be nice to have a process that:
 
 * Produces an index suitable for both the bie-index and ala-name-matching so that we can build the thing once and have it consistent.
-* Accepts a collection of complete DwCAs from different sources and resolves them
+* Accepts a collection of complete DwC-As from different sources and resolves them
 * Collates all the information available from all the sources and annotates a single taxon with things like additional spellings, author variants, vernacular names, identifiers from other sources, establishment means etc. etc.
 * Produces an accurate homonym index that reflects the data available.
 
@@ -32,3 +32,8 @@ This is more a set of principles at the moment. To be fleshed out.
 # Comments
 * It would be good to investigate how GBIF handle this issue and try and keep our approach similar, where possible. NdR.
 * I'm wondering how 2 similar but slightly different taxonomies would be represented? Would both exist in their imported structure but then simply have relationship links to the other taxonomies at the species (or lower) level or would the preferred taxonomy be in there and the lesser taxonomy only have the end branches (species, etc.) linked to the ends of the preferred taxonomy? In other words could I pull out the lesser taxonomy, including all higher taxa from the system? Or could I only get the version associated with the preferred taxonomy? NdR.
+* The two indexes currently have very different use cases: 
+  * Name matching index: Heres a classification, give me the best single match 
+  * BIE: Heres a string, search across anything in the ALA (taxa, layers, regions, place names, data set names, collections, wordpress pages) and allow faceting on the results. 
+Thats not to say they couldn't be merged, but the pain required for merging may not be worth it. DM
+* The name matching index supports a nested set structure, which the BIE index does not. This allows for searching across the occurrence records via any taxonomic rank. Maintaining/building the nested set is a pain as it means anything that is added to the classification necessitates a full rebuild of the index, and a reprocess in the Biocache.  DM
