@@ -31,9 +31,12 @@ This is more a set of principles at the moment. To be fleshed out.
 
 # Comments
 * It would be good to investigate how GBIF handle this issue and try and keep our approach similar, where possible. NdR.
+  * Dave has pointed me towards https://github.com/gbif/checklistbank DP
 * I'm wondering how 2 similar but slightly different taxonomies would be represented? Would both exist in their imported structure but then simply have relationship links to the other taxonomies at the species (or lower) level or would the preferred taxonomy be in there and the lesser taxonomy only have the end branches (species, etc.) linked to the ends of the preferred taxonomy? In other words could I pull out the lesser taxonomy, including all higher taxa from the system? Or could I only get the version associated with the preferred taxonomy? NdR.
+  * My thoughts were that you would get the version associated with the preferred taxonomy, with the concepts in the preferred taxonomy annotated with additional information about what other sources have to say about them. *Preferred* is a complicated concept, however, since eg. AusFungi seems to have a much better idea of where fungi should go than APNI, where some fungi have crept in, even though APNI is supposed to be the be-all and end-all. DP
 * The two indexes currently have different use cases: 
   * Name matching index: Heres a classification, give me the best single match 
   * BIE: Heres a string, search across anything in the ALA (taxa, layers, regions, place names, data set names, collections, wordpress pages) and allow faceting on the results. 
 The differences are at the built index level and the API. Thats not to say they couldn't be merged, but the effort required for merging may not be worth it. DM
 * The name matching index supports a nested set structure, which the BIE index does not. This allows for searching across the occurrence records via any taxonomic rank. Maintaining/building the nested set is a pain as it means anything that is added to the classification necessitates a full rebuild of the index, and a reprocess in the Biocache.  DM
+* My thoughts were that the process of resolution would necessarily create something that looks like the name matching index, so we might as well use it. If I re-process the source data at all, I rebuild the bie-index from scratch, since stuff may have shifted around significantly during the Talend OS resolution. DP
