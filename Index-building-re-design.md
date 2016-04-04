@@ -15,6 +15,8 @@ It would be nice to have a process that:
 
 In addition, with the introduction of New Zealand name lists, there's a regional component that needs to be addressed. Something excluded or misapplied in Australia might be perfectly legitimate in NZ. If there is more detailed distribution information, then handling state-based misapplications might also be possible.
 
+With distribution, displaying whether something is Aus-only, NZ-only, both, neither, PNG-only etc is something that should also be done.
+
 # Algorithm
 
 This is more a set of principles at the moment. To be fleshed out.
