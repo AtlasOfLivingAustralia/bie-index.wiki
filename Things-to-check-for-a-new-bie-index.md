@@ -86,4 +86,28 @@ This is assuming that you are doing a full switch-over
   * Filter by multimedia `Image` and check for image gallery
   * Filter by institution
 
+## BIE
+
+* Search for `Acacia dealbata` and see of the Autofill shows first Acacia Mill. for Acacia and then `Acacia dealbata Link shows in the pick list.
+  * Acacia dealbata Link should be the first search result to show
+* On the Acacia dealbata Link page
+  * The map should show concentration
+  * The records list should be populated
+  * The gallery should have images
+  * The names should link to APNI/APC
+  * The classification should show higher and lower classification
+  * The records graph should be populated
+  * The literature and sequences pages should produce results
+  * The data partners record should be populated
+  * Pick a record. Navigate to the record and back from the link to the species name. You should get back where you started.
+* Search for `Macropus parma`
+  * Conservation status should show as NSW Vulnerable
+* Search for `Bilby`
+  * The link should go to Macrotis lagotis (Reid, 1837)
+  * Conservation status should show for multiple records
+* Search for `Blue Gum`
+  * Multiple common and place names should appear
+* Search for `Bungendore`
+  * Multiple locations should appear
+  * Clicking on a location should show a map and species list for Bungendore in Explore your Area
 
