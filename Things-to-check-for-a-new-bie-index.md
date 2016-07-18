@@ -39,3 +39,51 @@ This is assuming that you are doing a full switch-over
 * ???
 * Profit!
 
+# Checks
+
+## Biocache
+
+* Ensure a blank simple search on the biocache shows the same number of records between the old and new systems
+* On the advanced search page, do a search on the following
+  * Taxon `Macropus` (needs correct capitalisation at the moment) should show all records of genus Macropus
+    * And not frogs, plants or any other riff-raff
+  * Text seach `Macropus` should show all records of genus Macropus and a scattering of other species the the name macropus in them scattered across the kingdoms. There should be Plantae and Fungi amongst them
+  * Search for raw species name `Macropus rufus` should turn up assorted red kangaroos
+  * Search for raw species name `Acacia dealbata` should turn up assorted silver wattles
+    * An occurrence of ` Acacia dealbata subsp. dealbata` should be present and linked to the correct taxon ID
+  * Search for species group `Mammals` should not have any weird kingdoms, phyla or classes floating about
+  * Search for the Australian Museum Entomology Collection should mostly show class Insecta, kingdom Animalia etc. There will be some errors as stuff like `Genus nov.` gets mismatched and some molluscs and other oddities.
+  * Search for country `Afghanistan` shows some specimens in collections
+    * Switching to the map view shows a scatter of occurrences in Afghanistan
+  * Search for state/territory `Australian Capital Territory` shows a list of records from the ACT
+    * Switching to the map view shows occurrences in the ACT (and Jervis Bay)
+  * Search for type status `holotype` shows a number of holotypes
+  * Search for record type `fossil specimen` shows assorted fossils
+  * Search for dataset name `ACT BioBlitz` should pop up two possible dataset names (one ACT BioBlitz and one ACT Bioblitz Moth Survey). A search for `ACT Bioblitz Moth Survey` should produce a list of moths
+  * Search for catalog number `K.446132` should produce an occurrence for Agrotis infusa
+  * Search for record number `6653` should produce a number of records with collecting number 6653
+  * Search from begin date `2016-05-01` or similar should produce a list of records with record date on or after that date
+  * Search with end date `1900-01-01` should produce a list of mouldy old records
+* On the batch taxon search page, a search for `Acacia` and `Macropus` should produce a mixture of records.
+  * Filtering the records by kingdom should narrow down to the appropriate genus. More or less, since the search is on raw name.
+* On the catalog number search, searching for `K.446132` and `K.446133` should return two records.
+* On the spatial search, searching for a circular area should produce a suitable range of species and the map view should show suitable results. The record images and charts should also show something for a decent area.
+* Search for taxon `Macropus`
+  * Filter by scientific name
+  * Filter by species
+  * Filter by subspecies
+  * Filter by rank to `subspecies`
+  * Filter by parent-child synonym and look for Macropus robustus robustus
+  * Filter by common name
+  * Filter by specimen type
+  * Filter by country of `Papua New Guinea` and check map view
+  * Filter by National Dynamic Land Cover and check map view
+  * Filter by Local Government Area and check map view
+  * Filter by Sensitive `generalised` and check for Macropus irma
+  * Filter by month
+  * Filter by State conservation `vulnerable` and check for Macropus parma
+  * Filter by record type `Image` and check for image gallery
+  * Filter by multimedia `Image` and check for image gallery
+  * Filter by institution
+
+
