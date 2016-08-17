@@ -32,6 +32,7 @@ This is assuming that you are doing a full switch-over
 * Swap the online and offline bie cores in solr
 * Run the rematch on the list server
 * Run the rematch on the SDS server
+* Run `biocache update-conservation-data` and `biocache update-habitat-data` to update conservation list status
 * Clear the caches on the biocache web services
 * Re-process the entire biocache
 * Re-index the entire biocache
@@ -85,6 +86,8 @@ This is assuming that you are doing a full switch-over
   * Filter by record type `Image` and check for image gallery
   * Filter by multimedia `Image` and check for image gallery
   * Filter by institution
+* Search for taxon `Climacteris picumnus`
+  * Ensure that individual occurrence records have a conservation status of endangered for the ACT
 
 ## BIE
 
