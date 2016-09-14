@@ -88,6 +88,11 @@ This is assuming that you are doing a full switch-over
   * Filter by institution
 * Search for taxon `Climacteris picumnus`
   * Ensure that individual occurrence records have a conservation status of endangered for the ACT
+* Search for State ACT
+  * Filter by State Conservation: Vulnerable and ensure that there are approximately 2 species listed
+  * Filter by State Conservation: Endangered and ensure that there are approximately 30 species listed (there should be 36 but some may not have occurrences)
+  * The state conservation list for ACT is at http://lists.ala.org.au/speciesListItem/list/dr649
+   
 
 ## BIE
 
