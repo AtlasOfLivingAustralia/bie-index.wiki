@@ -49,8 +49,8 @@ This is assuming that you are doing a full switch-over
   * Taxon `Macropus` (needs correct capitalisation at the moment) should show all records of genus Macropus
     * And not frogs, plants or any other riff-raff
   * Text seach `Macropus` should show all records of genus Macropus and a scattering of other species the the name macropus in them scattered across the kingdoms. There should be Plantae and Fungi amongst them
-  * Search for raw species name `Osphranter rufus` should turn up assorted red kangaroos
-  * Search for raw species name `Acacia dealbata` should turn up assorted silver wattles
+  * Search for Raw/Provided Scientific Name `Osphranter rufus` should turn up assorted red kangaroos
+  * Search for Raw/Provided Scientific Name `Acacia dealbata` should turn up assorted silver wattles
     * An occurrence of ` Acacia dealbata subsp. dealbata` should be present and linked to the correct taxon ID
   * Search for species group `Mammals` should not have any weird kingdoms, phyla or classes floating about
   * Search for the Australian Museum Entomology Collection should mostly show class Insecta, kingdom Animalia etc. There will be some errors as stuff like `Genus nov.` gets mismatched and some molluscs and other oddities.
@@ -66,7 +66,7 @@ This is assuming that you are doing a full switch-over
   * Search from begin date `2016-05-01` or similar should produce a list of records with record date on or after that date
   * Search with end date `1900-01-01` should produce a list of mouldy old records
 * On the batch taxon search page, a search for `Acacia` and `Macropus` should produce a mixture of records.
-  * Filtering the records by kingdom should narrow down to the appropriate genus. More or less, since the search is on raw name.
+  * Filtering the records by kingdom should narrow down to the appropriate genus. More or less, since the search is on raw/provided name.
 * On the catalog number search, searching for `K.446132` and `K.446133` should return two records.
 * On the spatial search, searching for a circular area should produce a suitable range of species and the map view should show suitable results. The record images and charts should also show something for a decent area.
 * Search for taxon `Macropus`
