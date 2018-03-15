@@ -48,7 +48,7 @@ This is assuming that you are doing a full switch-over
 * On the advanced search page, do a search on the following
   * Taxon `Macropus` (needs correct capitalisation at the moment) should show all records of genus Macropus
     * And not frogs, plants or any other riff-raff
-  * Text seach `Macropus` should show all records of genus Macropus and a scattering of other species the the name macropus in them scattered across the kingdoms. There should be Plantae and Fungi amongst them
+  * Text seach `Macropus` should show all records of genus Macropus and a scattering of other species with the name macropus in them scattered across the kingdoms. There should be Plantae and Fungi amongst them
   * Search for Raw/Provided Scientific Name `Osphranter rufus` should turn up assorted red kangaroos
   * Search for Raw/Provided Scientific Name `Acacia dealbata` should turn up assorted silver wattles
     * An occurrence of ` Acacia dealbata subsp. dealbata` should be present and linked to the correct taxon ID
