@@ -96,26 +96,49 @@ This is assuming that you are doing a full switch-over
 
 ## BIE
 
-* Search for `Acacia dealbata` and see of the Autofill shows first Acacia Mill. for Acacia and then `Acacia dealbata Link shows in the pick list.
+* Search for `Acacia dealbata` and see of the Autofill shows first Acacia for Acacia and then Acacia dealbata shows in the pick list.
   * Acacia dealbata Link should be the first search result to show
 * On the Acacia dealbata Link page
   * The map should show concentration
   * The records list should be populated
   * The gallery should have images
-  * The names should link to APNI/APC
+  * The names should link to APC and NZOR. There should be multiple synonyms and common names.
   * The classification should show higher and lower classification
-  * The records graph should be populated
+  * The records graphs should be populated
   * The literature and sequences pages should produce results
   * The data partners record should be populated
   * Pick a record. Navigate to the record and back from the link to the species name. You should get back where you started.
-* Search for `Macropus parma`
-  * Conservation status should show as NSW Vulnerable
+* Search for `Megaptera novaeangliae`
+  * Conservation status should show as AUS Vulnerable, NT Least Concern, QLD Vulnerable, etc.
 * Search for `Bilby`
   * The link should go to Macrotis lagotis (Reid, 1837)
   * Conservation status should show for multiple records
 * Search for `Blue Gum`
   * Multiple common and place names should appear
+* Search for `Platypus`
+  * The common name for Ornithorhynchus anatinus should show first, with an iconic species marker, followed by weird beetles and other stuff.
+* Search for `Kangaroo`
+  * Common names for Osphranter rufus, Dendrolagus lumholtzi, Macropus giganteus should appear first.
+* Search for `Grey Kangaroo`
+  * Macropus giganteus and Macropus fuliginosus should be in the first few results
 * Search for `Bungendore`
   * Multiple locations should appear
   * Clicking on a location should show a map and species list for Bungendore in Explore your Area
+* Search for `Biodiversity`
+  * Multiple data resources, data providers, institutions and spatial layers should appear
+  * Filter on `Data Resource` and choose the first result
+    * Should redirect to collectory resource
+  * Filter on `Institution` and choose the first result
+    * Should redirect to collectory resource
+  * Filter on `Layer` and choose the first result
+    * Should redirect to spatial toolbox
+* Search for `Salix`
+  * The first two results should be from Animalia and Plantae
+  * Filter on taxonomic rank
+  * Filter on image available
+  * Filter on taxonomic status
+* Search for `Macropus rufus`
+  * The first result should show an accepted name of Osphranter rufus
+  * Clicking on the Synonym entry should show the synonym page with a link to Osphranter rufus
+   
 
