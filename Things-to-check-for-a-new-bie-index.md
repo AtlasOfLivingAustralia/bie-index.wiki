@@ -1,6 +1,8 @@
 # Preparation
 
-This is assuming that you are doing a full switch-over
+This is assuming that you are doing a full switch-over.
+
+**Mostly obsolete** we can do a reprocess and switch inline now.
 
 * Check that there is enough space available. You will need (as of 2016) the following:
   * 700Gb on the system that runs cassandra for a new cassandra snapshot
@@ -30,7 +32,7 @@ This is assuming that you are doing a full switch-over
   * Run the image import
   * Run the occurrence count import
 * Swap the online and offline bie cores in solr
-* Run the rematch on the list server
+* Run the rematch on the list server - via `https://lists.ala.org.au/admin/speciesLists`
 * Run the rematch on the SDS server
 * Run `biocache update-conservation-data` and `biocache update-habitat-data` to update conservation list status
 * Clear the caches on the biocache web services
