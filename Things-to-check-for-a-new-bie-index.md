@@ -108,8 +108,12 @@ This is assuming that you are doing a full switch-over.
   * The classification should show higher and lower classification
   * The records graphs should be populated
   * The literature and sequences pages should produce results
+    * Several results should appear for the BHL and Trove
   * The data partners record should be populated
   * Pick a record. Navigate to the record and back from the link to the species name. You should get back where you started.
+* Search for `Lophochroa leadbeateri`
+  * Expert distribution should show on overview page
+  * No results should show for BHL
 * Search for `Megaptera novaeangliae`
   * Conservation status should show as AUS Vulnerable, NT Least Concern, QLD Vulnerable, etc.
 * Search for `Bilby`
